@@ -1,3 +1,5 @@
+
+
 # SemanticSegmentation
 在Cityscapes数据集上的Pytorch语义分割实践
 
@@ -8,6 +10,7 @@ an Awesome PyTorch's Semantic Segmentation Toolbox: [BLSeg]
 
 * Python 3
 * PyTorch >= 1.0.0
+* pyyaml
 * [dixitool]
 * tqdm
 * [cityscapesscripts]
